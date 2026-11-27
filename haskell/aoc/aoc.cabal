@@ -1,0 +1,25 @@
+cabal-version:      3.0
+name:               aoc
+version:            0.1.0.0
+build-type:         Simple
+
+-- Shared settings every day imports.
+-- containers (Data.Map, Data.Set) ships with GHC, so no download needed.
+common day
+    ghc-options:      -Wall
+    build-depends:    base >=4 && <5,
+                      containers,
+                      split,
+                      extra
+    default-language: GHC2021
+
+-- To add a day: copy day01/ to dayNN/ and add a stanza like this one.
+executable day01
+    import:           day
+    hs-source-dirs:   day01
+    main-is:          Main.hs
+
+executable day03
+    import:           day
+    hs-source-dirs:   day03
+    main-is:          Main.hs

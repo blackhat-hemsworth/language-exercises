@@ -12,3 +12,7 @@ dist-newstyle/
 
 # haskell-mooc
 score.json
+
+# zig build output
+.zig-cache/
+zig-out/

@@ -30,6 +30,15 @@
           zlsPkg
         ];
       };
+
+      # Stable Zig + the zls release built for it (used by aoc/).
+      stable = pkgs.mkShell {
+        packages = [
+          pkgs.zig
+          pkgs.zls
+          pkgs.hyperfine
+        ];
+      };
     });
   };
 }
