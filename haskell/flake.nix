@@ -32,6 +32,7 @@
             # Haskell Tooling
             haskellPackages.ghc
             haskellPackages.haskell-language-server
+            haskellPackages.doctest
             pkgs.cabal-install
             pkgs.stack
 

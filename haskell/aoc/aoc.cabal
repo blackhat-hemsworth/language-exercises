@@ -19,7 +19,22 @@ executable day01
     hs-source-dirs:   day01
     main-is:          Main.hs
 
+executable day02
+    import:           day
+    hs-source-dirs:   day02
+    main-is:          Main.hs
+
 executable day03
     import:           day
     hs-source-dirs:   day03
+    main-is:          Main.hs
+
+executable 2026-day01
+    import:           day
+    hs-source-dirs:   2026/day01
+    main-is:          Main.hs
+
+executable 2026-day02
+    import:           day
+    hs-source-dirs:   2026/day02
     main-is:          Main.hs
